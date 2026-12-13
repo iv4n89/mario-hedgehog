@@ -1,0 +1,7 @@
+*.gen
+*.sfc
+*.smc
+*.md.bin
+*.bin
+*.zip
+.codex-attachments/
